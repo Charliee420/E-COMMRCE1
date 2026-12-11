@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Wishlist | Elegance</title>
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Header (Simplified) -->
+    <header class="main-header">
+        <div class="logo">
+            <h1><a href="index.html">Elegance</a></h1>
+        </div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#fashion">Shop</a></li>
+                <li><a href="wishlist.html" class="active">Wishlist</a></li>
+            </ul>
+        </nav>
+        <div class="header-icons">
+            <a href="cart.html"><i class="fas fa-shopping-bag"></i><span class="badge">2</span></a>
+            <a href="account.html"><i class="far fa-user"></i></a>
+        </div>
+    </header>
+
+    <div class="page-title-section">
+        <h2>My Wishlist (3)</h2>
+    </div>
+
+    <section class="section-container wishlist-container">
+        <!-- Reusing product grid but with specific wishlist actions -->
+        <div class="product-grid">
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/product_dress.png" alt="Pastel Floral Dress">
+                    <button class="btn-remove-wishlist"><i class="fas fa-times"></i></button>
+                </div>
+                <div class="product-info">
+                    <h4>Pastel Floral Summer Dress</h4>
+                    <p class="price">$64</p>
+                    <button class="btn-add-cart">Move to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1617922001439-4a2e6562f328?auto=format&fit=crop&q=80&w=600"
+                        alt="Silk Saree">
+                    <button class="btn-remove-wishlist"><i class="fas fa-times"></i></button>
+                </div>
+                <div class="product-info">
+                    <h4>Elegant Silk Saree</h4>
+                    <p class="price">$120</p>
+                    <button class="btn-add-cart">Move to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/product_necklace.png" alt="Necklace">
+                    <button class="btn-remove-wishlist"><i class="fas fa-times"></i></button>
+                </div>
+                <div class="product-info">
+                    <h4>Rose Gold Diamond Necklace</h4>
+                    <p class="price">$1,299</p>
+                    <button class="btn-add-cart">Move to Cart</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="copyright">
+            <p>&copy; 2024 Elegance. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

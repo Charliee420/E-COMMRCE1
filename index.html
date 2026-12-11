@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Elegance - Premium Fashion for Women. Shop the latest trends in clothing, jewelry, and accessories.">
+    <title>Elegance | Style That Speaks You</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- 0. Offer Announcement Bar -->
+    <div class="announcement-bar">
+        <p>✨ Flat 40% OFF on Women’s Fashion – Limited Time Offer! ✨ <a href="#offers">Shop Now</a></p>
+    </div>
+
+    <!-- 1. Header Section -->
+    <header class="main-header">
+        <div class="logo">
+            <h1><a href="index.html"></a>Elegance</a></h1>
+        </div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="#fashion">Fashion</a></li>
+                <li><a href="#jewelry">Jewelry</a></li>
+                <li><a href="#beauty">Beauty</a></li>
+                <li><a href="#accessories">Accessories</a></li>
+                <li><a href="#offers">Offers</a></li>
+                <li><a href="account.html">Account</a></li>
+            </ul>
+        </nav>
+        <div class="header-icons">
+            <div class="lang-selector" style="margin-right: 15px;">
+                <select id="lang-select" style="border:none; background:transparent; font-family:var(--font-body);">
+                    <option value="en">EN</option>
+                    <option value="es">ES</option>
+                    <option value="fr">FR</option>
+                </select>
+            </div>
+
+            <div class="search-container">
+                <input type="text" placeholder="Search...">
+                <i class="fas fa-search"></i>
+            </div>
+            <a href="wishlist.html" aria-label="Wishlist"><i class="far fa-heart"></i></a>
+            <a href="cart.html" aria-label="Cart"><i class="fas fa-shopping-bag"></i><span class="badge">0</span></a>
+            <a href="account.html" aria-label="Profile"><i class="far fa-user"></i></a>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Size & Fit Modal -->
+    <div id="size-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h3>Find Your Perfect Fit</h3>
+            <p>Enter your details below:</p>
+            <input type="number" id="height-input" placeholder="Height (cm)" class="size-input">
+            <input type="number" id="weight-input" placeholder="Weight (kg)" class="size-input">
+            <button class="btn btn-primary" onclick="calculateSize()">Calculate Size</button>
+            <div id="size-result"></div>
+        </div>
+    </div>
+
+
+
+    <!-- 2. Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-background">
+            <img src="images/hero_banner.png" alt="Fashionable Woman in Pastel">
+        </div>
+        <div class="hero-content">
+            <h2>Style That Speaks You</h2>
+            <p>Discover our exclusive collection aimed at bringing out your inner elegance.</p>
+            <div class="cta-buttons">
+                <a href="#fashion" class="btn btn-primary">Shop Now</a>
+                <a href="#new-arrivals" class="btn btn-outline">Explore Collection</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Fashion Section -->
+    <section id="fashion" class="section-container">
+        <div class="section-header">
+            <h3>Curated Fashion</h3>
+            <p>Ethnic, Western, and everything in between.</p>
+        </div>
+
+        <div class="category-tabs">
+            <button class="tab-btn active" data-target="ethnic">Ethnic Wear</button>
+            <button class="tab-btn" data-target="western">Western Wear</button>
+            <button class="tab-btn" data-target="casual">Casual Wear</button>
+        </div>
+
+        <div class="product-grid" id="fashion-grid">
+            <!-- Products will be loaded dynamically via Javascript -->
+        </div>
+    </section>
+
+    <!-- 4. Jewelry Section -->
+    <section id="jewelry" class="section-container jewelry-section">
+        <div class="section-header">
+            <h3>Exquisite Jewelry</h3>
+            <p>Timeless pieces to adorn your beauty.</p>
+        </div>
+        <div class="jewelry-showcase">
+            <div class="jewelry-card featured">
+                <img src="images/product_necklace.png" alt="Diamond Necklace">
+                <div class="jewelry-details">
+                    <h4>Rose Gold Diamond Necklace</h4>
+                    <p>Perfect for bridal and evening wear</p>
+                    <span class="price">$1,299</span>
+                    <button class="btn btn-primary">View Details</button>
+                </div>
+            </div>
+            <div class="jewelry-grid-small">
+                <div class="jewelry-item">
+                    <h5>Earrings</h5>
+                    <p>Studs, Drops & Hoops</p>
+                </div>
+                <div class="jewelry-item">
+                    <h5>Bangles</h5>
+                    <p>Gold & Diamond</p>
+                </div>
+                <div class="jewelry-item">
+                    <h5>Rings</h5>
+                    <p>Solitaire & Bands</p>
+                </div>
+                <div class="jewelry-item">
+                    <h5>Bridal Sets</h5>
+                    <p>Complete Collection</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Beauty & Accessories Section -->
+    <section id="beauty" class="section-container bg-soft">
+        <div class="section-header">
+            <h3>Beauty & Accessories</h3>
+        </div>
+        <div class="grid-4">
+            <div class="category-card">
+                <div class="cat-icon"><i class="fas fa-spray-can"></i></div>
+                <h4>Makeup & Fragrance</h4>
+            </div>
+            <div class="category-card">
+                <div class="cat-icon"><i class="fas fa-shopping-bag"></i></div>
+                <h4>Handbags</h4>
+            </div>
+            <div class="category-card">
+                <div class="cat-icon"><i class="fas fa-shoe-prints"></i></div>
+                <h4>Footwear</h4>
+            </div>
+            <div class="category-card">
+                <div class="cat-icon"><i class="fas fa-ribbon"></i></div>
+                <h4>Hair Accessories</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Special Offers Section -->
+    <section id="offers" class="special-offers">
+        <div class="offer-content">
+            <h3>Flash Sale Ends In:</h3>
+            <div id="countdown" class="countdown">
+                <div class="time-box"><span id="hours">00</span><small>Hours</small></div>
+                <div class="time-box"><span id="minutes">00</span><small>Minutes</small></div>
+                <div class="time-box"><span id="seconds">00</span><small>Seconds</small></div>
+            </div>
+            <p>Get up to 60% OFF on selected items.</p>
+            <button class="btn btn-white">Shop The Sale</button>
+        </div>
+    </section>
+
+    <!-- 7. Trending & Best Sellers (Slider) -->
+    <section class="section-container">
+        <div class="section-header">
+            <h3>Trending Now</h3>
+        </div>
+        <div class="carousel-container">
+            <button class="carousel-btn prev"><i class="fas fa-chevron-left"></i></button>
+            <div class="carousel-track">
+                <!-- Duplicate cards for demo -->
+                <div class="product-card compact">
+                    <img src="images/product_dress.png" class="thumb">
+                    <h5>Floral Dress</h5>
+                    <p>$64</p>
+                </div>
+                <div class="product-card compact">
+                    <img src="images/product_necklace.png" class="thumb">
+                    <h5>Diamond Necklace</h5>
+                    <p>$1299</p>
+                </div>
+                <div class="product-card compact">
+                    <div class="placeholder-img"></div>
+                    <h5>Running Shoes</h5>
+                    <p>$89</p>
+                </div>
+                <div class="product-card compact">
+                    <div class="placeholder-img"></div>
+                    <h5>Summer Hat</h5>
+                    <p>$24</p>
+                </div>
+                <div class="product-card compact">
+                    <div class="placeholder-img"></div>
+                    <h5>Leather Bag</h5>
+                    <p>$150</p>
+                </div>
+            </div>
+            <button class="carousel-btn next"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </section>
+
+    <!-- 8. Customer Reviews -->
+    <section class="section-container reviews-section">
+        <div class="section-header">
+            <h3>Loved By Women</h3>
+        </div>
+        <div class="reviews-grid">
+            <div class="review-card">
+                <div class="user-avatar">S</div>
+                <p>"The quality of the silk saree was amazing. It felt so premium and the delivery was super fast!"</p>
+                <span>- Sarah J.</span>
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+            </div>
+            <div class="review-card">
+                <div class="user-avatar">M</div>
+                <p>"Finally a store that understands pastel aesthetics. I love my new dress!"</p>
+                <span>- Michelle K.</span>
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+            </div>
+            <div class="review-card">
+                <div class="user-avatar">A</div>
+                <p>"Great customer support and lovely packaging. Felt like opening a gift."</p>
+                <span>- Ananya R.</span>
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Newsletter -->
+    <section class="newsletter-section">
+        <div class="newsletter-content">
+            <h3>Join Our Inner Circle</h3>
+            <p>Get exclusive offers straight to your inbox.</p>
+            <form class="subscribe-form">
+                <input type="email" placeholder="Enter your email address">
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 10. Footer -->
+    <footer class="main-footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Elegance</h4>
+                <p>Premium fashion for the modern woman.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="track-order.html">Track Order</a></li>
+                    <li><a href="#">Returns</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Customer Support</h4>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Shipping Info</a></li>
+                    <li><a href="#">Size Guide</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>We Accept</h4>
+                <div class="payment-icons">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2024 Elegance. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart | Elegance</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <h1><a href="index.html">Elegance</a></h1>
+        </div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#fashion">Shop</a></li>
+            </ul>
+        </nav>
+        <div class="header-icons">
+            <a href="wishlist.html"><i class="far fa-heart"></i></a>
+            <a href="account.html"><i class="far fa-user"></i></a>
+        </div>
+    </header>
+
+    <div class="page-title-section">
+        <h2>Your Shopping Bag</h2>
+    </div>
+
+    <section class="section-container cart-wrapper">
+        <div class="cart-items">
+            <!-- Cart Header -->
+            <div class="cart-header">
+                <div>Product</div>
+                <div>Price</div>
+                <div>Quantity</div>
+                <div>Total</div>
+                <div></div>
+            </div>
+
+            <!-- Item 1 -->
+            <div class="cart-row">
+                <div class="cart-product-col">
+                    <img src="images/product_dress.png" alt="Dress">
+                    <div class="cart-prod-details">
+                        <h4>Pastel Floral Summer Dress</h4>
+                        <p>Size: M</p>
+                    </div>
+                </div>
+                <div class="cart-price">$64.00</div>
+                <div class="cart-qty">
+                    <button class="qty-btn minus">-</button>
+                    <input type="text" value="1" readonly>
+                    <button class="qty-btn plus">+</button>
+                </div>
+                <div class="cart-total">$64.00</div>
+                <div class="cart-remove"><i class="fas fa-trash-alt"></i></div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="cart-row">
+                <div class="cart-product-col">
+                    <img src="images/product_necklace.png" alt="Necklace">
+                    <div class="cart-prod-details">
+                        <h4>Rose Gold Diamond Necklace</h4>
+                        <p>Length: 18"</p>
+                    </div>
+                </div>
+                <div class="cart-price">$1,299.00</div>
+                <div class="cart-qty">
+                    <button class="qty-btn minus">-</button>
+                    <input type="text" value="1" readonly>
+                    <button class="qty-btn plus">+</button>
+                </div>
+                <div class="cart-total">$1,299.00</div>
+                <div class="cart-remove"><i class="fas fa-trash-alt"></i></div>
+            </div>
+        </div>
+
+        <!-- Order Summary -->
+        <div class="order-summary">
+            <h3>Order Summary</h3>
+            <div class="summary-line">
+                <span>Subtotal</span>
+                <span>$1,363.00</span>
+            </div>
+            <div class="summary-line">
+                <span>Shipping</span>
+                <span>Free</span>
+            </div>
+            <div class="summary-line">
+                <span>Tax (Est.)</span>
+                <span>$45.00</span>
+            </div>
+            <div class="summary-line total">
+                <span>Total</span>
+                <span>$1,408.00</span>
+            </div>
+            <button class="btn btn-primary checkout-btn">Proceed to Checkout</button>
+            <button class="btn btn-outline checkout-btn"
+                style="margin-top: 10px; border-color: var(--accent-gold); color: var(--accent-gold);"><i
+                    class="fas fa-bolt"></i> Smart One-Click Checkout</button>
+            <p class="secure-text"><i class="fas fa-lock"></i> Secure Checkout</p>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="copyright">
+            <p>&copy; 2024 Elegance. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

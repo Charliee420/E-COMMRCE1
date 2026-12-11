@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Account | Elegance</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <h1><a href="index.html">Elegance</a></h1>
+        </div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="wishlist.html">Wishlist</a></li>
+            </ul>
+        </nav>
+        <div class="header-icons">
+            <a href="cart.html"><i class="fas fa-shopping-bag"></i></a>
+        </div>
+    </header>
+
+    <div class="page-title-section">
+        <h2>My Account</h2>
+    </div>
+
+    <section class="section-container account-container">
+
+        <!-- Sidebar Navigation -->
+        <div class="account-sidebar">
+            <div class="user-profile-summary">
+                <div class="avatar-large">S</div>
+                <h4>Sophia Williams</h4>
+                <p>sophia.w@example.com</p>
+            </div>
+            <ul class="account-nav">
+                <li class="active"><a href="#"><i class="fas fa-th-large"></i> Dashboard</a></li>
+                <li><a href="#"><i class="fas fa-box-open"></i> My Orders</a></li>
+                <li><a href="#"><i class="fas fa-map-marker-alt"></i> Addresses</a></li>
+                <li><a href="#"><i class="fas fa-heart"></i> Wishlist</a></li>
+                <li><a href="#"><i class="fas fa-cog"></i> Account Details</a></li>
+                <li class="logout"><a href="#"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+            </ul>
+        </div>
+
+        <!-- Main Content Area -->
+        <div class="account-content">
+
+            <!-- Dashboard View -->
+            <div class="dashboard-section">
+                <h3>Hello, Sophia!</h3>
+                <p>From your account dashboard you can view your <a href="#">recent orders</a>, manage your <a
+                        href="#">shipping and billing addresses</a>, and <a href="#">edit your password and account
+                        details</a>.</p>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <i class="fas fa-shopping-bag"></i>
+                        <h5>2</h5>
+                        <p>Orders in Progress</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-check-circle"></i>
+                        <h5>12</h5>
+                        <p>Completed Orders</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-wallet"></i>
+                        <h5>$450</h5>
+                        <p>Wallet Balance</p>
+                    </div>
+                    <div class="stat-card" style="background: linear-gradient(135deg, #fff0f3 0%, #e6e6fa 100%);">
+                        <i class="fas fa-crown"></i>
+                        <h5>1,250</h5>
+                        <p>Loyalty Points</p>
+                    </div>
+                </div>
+
+                <div class="recent-orders">
+                    <h3>Recent Orders</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Order #</th>
+                                <th>Date</th>
+                                <th>Status</th>
+                                <th>Total</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><a href="track-order.html"
+                                        style="color:var(--rose-gold); font-weight:600;">#8342</a></td>
+                                <td>Oct 24, 2024</td>
+                                <td><span class="status processing">Processing</span></td>
+                                <td>$135.00</td>
+                            </tr>
+                            <tr>
+                                <td><a href="track-order.html"
+                                        style="color:var(--rose-gold); font-weight:600;">#8110</a></td>
+                                <td>Sep 12, 2024</td>
+                                <td><span class="status delivered">Delivered</span></td>
+                                <td>$45.00</td>
+                            </tr>
+                            <tr>
+                                <td><a href="track-order.html"
+                                        style="color:var(--rose-gold); font-weight:600;">#7922</a></td>
+                                <td>Aug 05, 2024</td>
+                                <td><span class="status delivered">Delivered</span></td>
+                                <td>$210.00</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer class="main-footer">
+        <div class="copyright">
+            <p>&copy; 2024 Elegance. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
